@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dune Coffee | Small-batch roastery (concept design)</title>
+<meta name="description" content="Dune Coffee is a concept website for a small-batch coffee roastery. A design draft by KAVREN, not a real cafe.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%2713%27 fill=%27%233b2314%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="s.css">
+</head>
+<body>
+<header class="nav"><a class="logo" href="#top">Dune<span>.</span></a><nav><a href="#pour">The pour</a><a href="#menu">Menu</a><a href="#visit">Visit</a><a class="btn sm" href="#menu">Order ahead</a></nav></header>
+
+<section class="hero" id="top">
+  <div class="hero__txt">
+    <p class="tag">Small-batch roastery / Concept draft</p>
+    <h1>Coffee,<br><em>slowly</em><br>done right.</h1>
+    <p class="lead">We roast twice a week in 6 kg batches and pour every cup by hand. If it is not worth waiting for, it is not on the bar.</p>
+    <div class="cta"><a class="btn" href="#menu">See the menu</a><a class="btn ghost" href="#pour">Watch a pour</a></div>
+  </div>
+  <div class="hero__cup" aria-hidden="true">
+    <svg viewBox="0 0 400 420" class="cup">
+      <defs><linearGradient id="cg" x1="0" x2="1"><stop offset="0" stop-color="#fff8ee"/><stop offset=".6" stop-color="#ecdcc5"/><stop offset="1" stop-color="#cdb594"/></linearGradient>
+      <radialGradient id="cf" cx=".4" cy=".3"><stop offset="0" stop-color="#8a5a34"/><stop offset="1" stop-color="#3b2314"/></radialGradient></defs>
+      <ellipse cx="200" cy="384" rx="150" ry="22" fill="#00000022"/>
+      <ellipse cx="200" cy="360" rx="140" ry="26" fill="#d7c4a6"/>
+      <path d="M70 150h260v110c0 70-52 112-130 112S70 330 70 260z" fill="url(#cg)"/>
+      <path d="M330 175c60-8 70 70 6 92" fill="none" stroke="#e1cfb3" stroke-width="22" stroke-linecap="round"/>
+      <ellipse cx="200" cy="150" rx="130" ry="30" fill="#f6ead6"/><ellipse cx="200" cy="152" rx="114" ry="23" fill="url(#cf)"/>
+      <path d="M170 150c20-8 40-8 60 0-20 6-40 6-60 0" fill="#d6a56a" opacity=".8"/>
+      <g class="steam" fill="none" stroke="#3b2314" stroke-width="5" stroke-linecap="round" opacity=".28"><path d="M160 110c-20-24 20-34 0-62"/><path d="M200 112c-20-24 20-34 0-62"/><path d="M240 110c-20-24 20-34 0-62"/></g>
+    </svg>
+  </div>
+  <div class="beans" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</section>
+
+<div class="marq" aria-hidden="true"><div><span>ETHIOPIA YIRGACHEFFE &bull; COLOMBIA HUILA &bull; KENYA NYERI &bull; BRAZIL SUL DE MINAS &bull; ETHIOPIA YIRGACHEFFE &bull; COLOMBIA HUILA &bull; KENYA NYERI &bull; BRAZIL SUL DE MINAS &bull; </span><span>ETHIOPIA YIRGACHEFFE &bull; COLOMBIA HUILA &bull; KENYA NYERI &bull; BRAZIL SUL DE MINAS &bull; ETHIOPIA YIRGACHEFFE &bull; COLOMBIA HUILA &bull; KENYA NYERI &bull; BRAZIL SUL DE MINAS &bull; </span></div></div>
+
+<section class="pour" id="pour">
+  <div class="pour__pin">
+    <div class="pour__txt">
+      <p class="tag" id="stepno">Step 1 of 4</p>
+      <h2 id="steph">Weigh.</h2>
+      <p id="stepp">18 grams of fresh beans, to the tenth of a gram. Consistency starts on the scale.</p>
+      <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="pour__scene">
+      <svg viewBox="0 0 400 520" id="scene">
+        <g id="beanpile"><ellipse cx="200" cy="470" rx="150" ry="16" fill="#00000018"/>
+        </g>
+        <g id="kettle" style="transform-origin:330px 120px"><path d="M255 90h120l-14 54c-3 14-13 22-26 22h-40c-13 0-23-8-26-22z" fill="#2a2a2a"/><path d="M255 100c-30-8-50 6-60 18" stroke="#2a2a2a" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M375 96c24 2 30 24 18 40" stroke="#2a2a2a" stroke-width="8" fill="none" stroke-linecap="round"/><rect x="298" y="78" width="38" height="14" rx="6" fill="#1a1a1a"/></g>
+        <path id="stream" d="M236 160 V292" stroke="#7a4a26" stroke-width="5" stroke-linecap="round" fill="none" stroke-dasharray="6 7"/>
+        <g id="dripper"><path d="M110 250h180l-30 90h-120z" fill="#e9dcc7" stroke="#cdb594" stroke-width="3"/><rect x="100" y="240" width="200" height="14" rx="7" fill="#d7c4a6"/><rect x="170" y="340" width="60" height="12" rx="4" fill="#cdb594"/></g>
+        <g id="mug"><path d="M120 360h160v60c0 50-30 70-80 70s-80-20-80-70z" fill="#fff8ee" stroke="#d7c4a6" stroke-width="3"/>
+          <clipPath id="mc"><path d="M124 364h152v56c0 46-28 66-76 66s-76-20-76-66z"/></clipPath>
+          <rect id="fill" x="120" y="490" width="160" height="130" fill="#4a2a16" clip-path="url(#mc)"/>
+          <path d="M280 380c40-4 44 40 4 52" fill="none" stroke="#d7c4a6" stroke-width="12" stroke-linecap="round"/></g>
+        <g id="scale"><rect x="90" y="470" width="220" height="38" rx="12" fill="#3b2314"/><text x="200" y="496" text-anchor="middle" fill="#f3e9dc" font-family="Bricolage,sans-serif" font-size="20" font-weight="700" id="gram">18.0 g</text></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <p class="tag">Menu</p><h2>On the bar<br>this week.</h2>
+  <div class="mgrid">
+    <article><div class="ic" style="--c:#c98b4f"></div><h3>Espresso</h3><p>Brazil blend. Chocolate, hazelnut, a clean finish.</p><b>55 EGP</b></article>
+    <article><div class="ic" style="--c:#e8cfa6"></div><h3>Flat white</h3><p>Double shot, silky milk, no foam mountain.</p><b>75 EGP</b></article>
+    <article><div class="ic" style="--c:#9a5b34"></div><h3>V60 pour-over</h3><p>Ethiopia Yirgacheffe. Jasmine, peach, tea-like body.</p><b>95 EGP</b></article>
+    <article><div class="ic" style="--c:#6d7d4a"></div><h3>Iced matcha</h3><p>Ceremonial grade, oat milk, a little honey.</p><b>90 EGP</b></article>
+    <article><div class="ic" style="--c:#d9a05b"></div><h3>Date and cardamom bun</h3><p>Baked at 7 am. Gone by noon.</p><b>65 EGP</b></article>
+    <article><div class="ic" style="--c:#b35a3a"></div><h3>Beans, 250 g</h3><p>Roasted this week. Whole or ground for your brewer.</p><b>380 EGP</b></article>
+  </div>
+  <p class="fine">Sample menu and prices for a design concept.</p>
+</section>
+
+<section class="visit" id="visit">
+  <div><p class="tag">Visit</p><h2>Come in.<br>Sit a while.</h2></div>
+  <ul><li><b>Hours</b><span>Daily 7 am to 10 pm</span></li><li><b>Roastery</b><span>Tuesday and Friday mornings</span></li><li><b>Wi-Fi</b><span>Fast, free, no password drama</span></li><li><b>Order ahead</b><span>Demo button, nothing is sent</span></li></ul>
+</section>
+<footer><span class="logo">Dune<span>.</span></span><p>A concept design by KAVREN. Dune Coffee is not a real cafe and this is not a client commission. Names, menu and prices are placeholders.</p></footer>
+<script src="s.js"></script>
+</body>
+</html>
